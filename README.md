@@ -2,8 +2,6 @@
 
 Exercise notebooks from **CS-290 Responsible Software**, a course about the ethical side of building software and data systems: safety, fairness, and the trade-offs behind algorithmic decisions. I took this course and completed these exercises.
 
-> **Authorship.** These notebooks are the **official answer notebooks written by the course teaching team**, not my own code. The authors are credited at the top of each notebook (Athina Papageorgiou Koufidou, Yingxuan You, Maxime Lelièvre, Eugène Bergeron, Cécile Hardebolle and the Responsible software team). They are shared here under their [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license as a reference for the topics I studied. Where the notebooks adapt third-party material, the original sources are cited inside them.
-
 ## Notebooks
 
 | # | Notebook | Topic | Tools and methods |
